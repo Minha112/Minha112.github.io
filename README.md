@@ -35,7 +35,7 @@ Open the local URL printed by Vite (default: `http://localhost:5173`).
 
 ## Publishing
 
-The site is hosted on GitHub Pages at https://minha112.github.io. Every push to `main` builds and publishes it (`.github/workflows/deploy.yml`).
+The site is hosted on Vercel at https://minha-tv-smoky.vercel.app. Vercel builds and publishes every push to `main`. A GitHub Pages workflow is also included (`.github/workflows/deploy.yml`).
 
 ## Project Structure
 
