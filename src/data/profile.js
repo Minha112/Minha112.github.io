@@ -13,7 +13,7 @@ export const PROFILE = {
     paragraphs: [
       "I'm a Computer Science Engineering graduate and Python Full Stack Developer who enjoys turning ideas into practical digital experiences. I love exploring how things work, solving problems and building applications that combine thoughtful design with reliable functionality.",
 
-      "Through internships and personal projetcs, I've gained hands-on experience developing web applications, working with databases, implementing authentication and bringing features from concept to completion. I'm always curious to learn, experiment and take on new challenges.",
+      "Through internships and personal projects, I've gained hands-on experience developing web applications, working with databases, implementing authentication and bringing features from concept to completion. I'm always curious to learn, experiment and take on new challenges.",
     ],
   },
   email: 'minhatv781@gmail.com',

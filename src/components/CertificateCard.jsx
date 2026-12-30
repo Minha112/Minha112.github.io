@@ -27,7 +27,7 @@ export default function CertificateCard({ certificate, onOpen }) {
       </span>
       <span className="cert-title">{title}</span>
       <span className="cert-meta">
-        {issuer} · {date}
+        {[issuer, date].filter(Boolean).join(' · ')}
       </span>
     </button>
   );

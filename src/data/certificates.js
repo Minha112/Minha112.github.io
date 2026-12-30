@@ -10,6 +10,16 @@ const IMAGES = '/images/certificates';
 
 export const CERTIFICATES = [
   {
+    id: 'ai-skills-passport',
+    title: 'AI Skills Passport',
+    issuer: 'EY and Microsoft',
+    details: 'Completed the AI Skills Passport course offered by EY and Microsoft.',
+    skills: ['Artificial Intelligence'],
+    image: `${IMAGES}/ai-skills-passport.webp`,
+    width: 1280,
+    height: 905,
+  },
+  {
     id: 'ibm-data-analytics',
     title: 'Introduction to Data Analytics',
     issuer: 'IBM',

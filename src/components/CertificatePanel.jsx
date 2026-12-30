@@ -58,7 +58,7 @@ export default function CertificatePanel({ certificate, open, onClose }) {
                 <Check size={12} strokeWidth={3} aria-hidden="true" />
               </span>
             )}
-            <span>· {certificate.date}</span>
+            {certificate.date && <span>· {certificate.date}</span>}
           </p>
 
           <ul className="cert-panel-skills" aria-label="Topics">
