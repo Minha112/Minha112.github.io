@@ -1,0 +1,18 @@
+node_modules
+dist
+.DS_Store
+*.local
+.env
+.env.*
+
+# Private working files: kept on this computer, not published
+AUTOSENSE_Project_Pack/
+CONTENT_TODO.md
+PORTFOLIO_MASTER_PLAN.md
+
+# Old images and notes the site no longer uses
+public/cv/README-ADD-CV.txt
+public/images/anime-illustration-placeholder.svg
+public/images/profile-placeholder.svg
+public/images/hero-portrait-placeholder.svg
+public/images/projects/*.svg
